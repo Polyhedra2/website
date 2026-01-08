@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<rss xmlns:iweb="http://www.apple.com/iweb" version="2.0">
+  <channel>
+    <title>Design Resources</title>
+    <link>https://polyhedra.au/Polyhedra/Design_Resources</link>
+    <description></description>
+    <item>
+      <title>PTV Master Style Guidelines</title>
+      <link>https://polyhedra.au/Polyhedra/Design_Resources/Entries/2026/1/8_PTV_Master_Style_Guidelines.html</link>
+      <guid isPermaLink="false">10ce9384-b965-42b3-8aff-97732eff58ba</guid>
+      <pubDate>Thu, 8 Jan 2026 18:12:36 +1100</pubDate>
+      <iweb:comment enabled="0" count="0" link="https://polyhedra.au/Polyhedra/Design_Resources/Entries/2026/1/8_PTV_Master_Style_Guidelines.html#comment_layer"></iweb:comment>
+    </item>
+    <iweb:dateFormat>EEEE, d MMMM y</iweb:dateFormat>
+    <iweb:baseURL>https://polyhedra.au/Polyhedra/Design_Resources</iweb:baseURL>
+    <iweb:maximumSummaryItems>5</iweb:maximumSummaryItems>
+  </channel>
+</rss>

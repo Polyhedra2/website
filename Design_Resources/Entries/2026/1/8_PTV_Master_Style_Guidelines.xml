@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<content collectionGUID="9A21178D-90CB-4F2F-AB64-2CC4A869A9DB">
+  <lastEdited clientType="local-build-20260108" date="2026-01-08 08:14:11 +0000"/>
+  <textBox id="generic-title-attributes" dynamic="no" visible="yes">
+    <richText>&lt;b&gt;PTV Master Style Guidelines&lt;/b&gt;</richText>
+  </textBox>
+  <textBox id="generic-datefield-attributes" dynamic="no" visible="yes">
+    <richText>&lt;b&gt;Thursday, 8 January 2026&lt;/b&gt;</richText>
+  </textBox>
+  <textBox id="generic-body-attributes" dynamic="no" visible="yes">
+    <richText>A few months ago, I found the full PTV Master Style Guidelines on the Department of Transport and Planning website, but it looks like they&#x2019;ve removed it since then. Fortunately I have a full backup here.</richText>
+  </textBox>
+  <image id="generic-picture-attributes" dynamic="no" visible="yes" src="8_PTV_Master_Style_Guidelines_files/shapeimage_1.png" left="0px" top="0px" width="700px" height="400px"/>
+</content>
